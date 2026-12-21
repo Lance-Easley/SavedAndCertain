@@ -16,6 +16,9 @@ S&C Logos/
 # Build script
 transform_v3.py
 
+# Writing Studio (local editor + markdown sources for the writings)
+writing-studio/
+
 # Dev tools
 preview.sh
 
